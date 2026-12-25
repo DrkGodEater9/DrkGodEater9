@@ -8,7 +8,7 @@
 
 ## About me
 
-I'm an **AI engineer** and **machine learning enthusiast**, studying systems engineering in Bogotá (originally from Yopal, Casanare). I like taking AI out of the notebook and into things people can use: a fleet of cars that spots potholes, a bot that reads prescriptions, skills that make coding assistants think before they code.
+I'm an **AI engineer** and **machine learning enthusiast**, studying systems engineering in Bogotá (originally from Yopal, Casanare). I like taking AI out of the notebook and into things people can use: a fleet of cars that spots potholes, an AI assistant for Bogotá's international relations data, skills that make coding assistants think before they code.
 
 ## Featured projects
 
@@ -16,7 +16,7 @@ I'm an **AI engineer** and **machine learning enthusiast**, studying systems eng
   <a href="https://github.com/DrkGodEater9/the-forge"><img src="assets/forge.svg" width="49%" alt="The Forge"/></a>
   <a href="https://github.com/DrkGodEater9/Qnx-2026_hackathon_Pothole-Eye"><img src="assets/pothole.svg" width="49%" alt="Pothole Eye"/></a>
   <a href="https://github.com/DrkGodEater9/nasa-space-apps-2026-burn-calendar"><img src="assets/fire.svg" width="49%" alt="Colombia Burn Calendar"/></a>
-  <a href="https://github.com/DrkGodEater9/merryShipmas-tookit"><img src="assets/pill.svg" width="49%" alt="TookIt"/></a>
+  <a href="https://github.com/DrkGodEater9/Hackathon-De-Innovacion-Globo-2.0"><img src="assets/globe.svg" width="49%" alt="GLOBO 2.0, hackathon winner"/></a>
   <a href="https://github.com/DrkGodEater9/all-in-one-life"><img src="assets/os.svg" width="49%" alt="Personal OS"/></a>
   <a href="https://github.com/DrkGodEater9/sad-ganaderia"><img src="assets/sad.svg" width="49%" alt="SAD Ganadería"/></a>
 </p>
