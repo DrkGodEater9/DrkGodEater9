@@ -20,6 +20,7 @@ I'm an **AI engineer** and **machine learning enthusiast**, studying systems eng
   <a href="https://github.com/DrkGodEater9/Hackathon-De-Innovacion-Globo-2.0"><img src="assets/globe.svg" width="49%" alt="GLOBO 2.0, hackathon winner"/></a>
   <a href="https://github.com/DrkGodEater9/all-in-one-life"><img src="assets/os.svg" width="49%" alt="Personal OS"/></a>
   <a href="https://github.com/DrkGodEater9/sad-ganaderia"><img src="assets/sad.svg" width="49%" alt="SAD Ganadería"/></a>
+  <a href="https://github.com/DrkGodEater9/axel-pilot"><img src="assets/axel.svg" width="49%" alt="AxelPilot"/></a>
 </p>
 
 <details>
@@ -32,7 +33,6 @@ I'm an **AI engineer** and **machine learning enthusiast**, studying systems eng
 | [Mind Maps](https://github.com/DrkGodEater9/MapasMentales) | Turns Markdown into a navigable mind map, with PNG and PDF export | [Live](https://mapas-mentales-seven.vercel.app) |
 | [Short Fuse](https://github.com/DrkGodEater9/short-fuse) | Word game against the clock | [Live](https://short-fuse-ashy.vercel.app) |
 | [TookIt](https://github.com/DrkGodEater9/merryShipmas-tookit) | Medication reminders for aging parents over iMessage |  |
-| [AxelPilot](https://github.com/DrkGodEater9/axel-pilot) | Voice-guided PC assistant that teaches step by step (early setup) |  |
 | [Operations Research II](https://github.com/DrkGodEater9/investigacion-de-operaciones-2) | Study site with theory, worked steps and practice |  |
 
 </details>
