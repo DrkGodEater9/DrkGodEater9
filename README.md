@@ -18,7 +18,7 @@ I'm an **AI engineer** and **machine learning enthusiast**, studying systems eng
   <a href="https://github.com/DrkGodEater9/nasa-space-apps-2026-burn-calendar"><img src="assets/fire.svg" width="49%" alt="Colombia Burn Calendar"/></a>
   <a href="https://github.com/DrkGodEater9/Hackathon-De-Innovacion-Globo-2.0"><img src="assets/globe.svg" width="49%" alt="GLOBO 2.0, hackathon winner"/></a>
   <a href="https://github.com/DrkGodEater9/all-in-one-life"><img src="assets/os.svg" width="49%" alt="Personal OS"/></a>
-  <a href="https://github.com/DrkGodEater9/NEXO-UD"><img src="assets/nexo.svg" width="49%" alt="NEXO-UD"/></a>
+  <a href="https://github.com/DrkGodEater9/sad-ganaderia"><img src="assets/sad.svg" width="49%" alt="SAD Ganadería"/></a>
 </p>
 
 ## Tech
