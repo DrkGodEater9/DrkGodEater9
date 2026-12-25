@@ -22,6 +22,21 @@ I'm an **AI engineer** and **machine learning enthusiast**, studying systems eng
   <a href="https://github.com/DrkGodEater9/sad-ganaderia"><img src="assets/sad.svg" width="49%" alt="SAD Ganadería"/></a>
 </p>
 
+<details>
+<summary><b>More projects</b> (click to open)</summary>
+
+| Project | What it is | Demo |
+|---|---|---|
+| [NEXO-UD](https://github.com/DrkGodEater9/NEXO-UD) | Academic planner for courses and schedules at Universidad Distrital | [Live](https://nexo-ud-front.vercel.app) |
+| [Interactive Microeconomics](https://github.com/DrkGodEater9/Microeconom-a-Interactiva) | Chapter-by-chapter guide with interactive charts and quizzes | [Live](https://microeconmiainteractiva.vercel.app) |
+| [Mind Maps](https://github.com/DrkGodEater9/MapasMentales) | Turns Markdown into a navigable mind map, with PNG and PDF export | [Live](https://mapas-mentales-seven.vercel.app) |
+| [Short Fuse](https://github.com/DrkGodEater9/short-fuse) | Word game against the clock | [Live](https://short-fuse-ashy.vercel.app) |
+| [TookIt](https://github.com/DrkGodEater9/merryShipmas-tookit) | Medication reminders for aging parents over iMessage |  |
+| [AxelPilot](https://github.com/DrkGodEater9/axel-pilot) | Voice-guided PC assistant that teaches step by step (early setup) |  |
+| [Operations Research II](https://github.com/DrkGodEater9/investigacion-de-operaciones-2) | Study site with theory, worked steps and practice |  |
+
+</details>
+
 ## Tech
 
 <p align="center">
